@@ -13,4 +13,4 @@ Feel free to explore the different project proposals. If you have any questions 
 - [Indoor Navigation System](IndoorNavigation.md)
 - [Monitoring Product Platform](MonitoringProduct.md)
 - [Price Competition Analysis](PriceCompetition.md)
-- [Teacher MemPool Management](Teacher_MemPool.md)
+- [Teacher MemPool Management](Teacher  (Idea)_MemPool.md)
