@@ -4,7 +4,7 @@ Hi! These are my project ideas for my MSc thesis at Birkbeck, University of Lond
 
 Feel free to explore the different project proposals. If you have any questions or would like to share your thoughts, please reach out via:
 
-- **Email**: [Contact me](mailto:fmacay01@mail.bbk.ac.uk)
+- **Email**: [francisco.macaya22@gmail.com](mailto:francisco.macaya22@gmail.com)
 - **LinkedIn**: [Francisco Macaya](https://www.linkedin.com/in/francisco-macaya-m-b8a386151/)
 
 ## Projects
